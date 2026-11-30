@@ -73,7 +73,7 @@ Es licenciado en educación musical de la [Universidad Pedagógica nacional](htt
 
 *Musicalidad y cohesion social: Una aproximación experimental y bibliográfica desde el trabajo en equipo*
 
-<a href="http://hdl.handle.net/20.500.12209/10443" target="_blank">http://hdl.handle.net/20.500.12209/10443</a>
+<a href="https://hdl.handle.net/20.500.12209/10443" target="_blank">https://hdl.handle.net/20.500.12209/10443</a>
 
 Universidad Pedagógica Nacional, 2018-2019
 

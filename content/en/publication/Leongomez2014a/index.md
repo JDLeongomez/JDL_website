@@ -64,7 +64,7 @@ url_project = ""
 url_slides = ""
 url_video = ""
 url_poster = ""
-url_source = "http://hdl.handle.net/1893/21102"
+url_source = "https://hdl.handle.net/1893/21102"
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.

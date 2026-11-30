@@ -3,7 +3,7 @@ title = "Light is not always right: Peri‑iridial lightness reduces attractiven
 date = 2026-01-02T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Vojtěch Fiala", "Juan Olvido Perea-García", "Petr Tureček", "Sławomir Wacewicz", "admin", "Šimon Pokorný", "Ondřej Pavlovič", "S. Adil Saribay", "Farid Pazhoohi", "Robert Mbe Akoko", "Karel"]
+authors = ["Vojtěch Fiala", "Juan Olvido Perea-García", "Petr Tureček", "Sławomir Wacewicz", "admin", "Šimon Pokorný", "Ondřej Pavlovič", "S. Adil Saribay", "Farid Pazhoohi", "Robert Mbe Akoko", "karel"]
 
 
 # Publication type.

@@ -54,7 +54,7 @@ projects = []
 slides = "example-slides"
 
 # Links (optional).
-url_pdf = "http://revistas.pedagogica.edu.co/index.php/revistafba/article/view/2980/2675"
+url_pdf = "https://revistas.upn.edu.co/index.php/revistafba/article/view/2980/2675"
 url_preprint = ""
 url_code = ""
 url_dataset = ""

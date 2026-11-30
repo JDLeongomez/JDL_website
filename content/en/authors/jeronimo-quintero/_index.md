@@ -56,7 +56,7 @@ user_groups:
 
 Universidad El Bosque, 2024-2025
 
-**Supervisor:** [Juan David Leongómez](/es/#about) and [Oscar R. Sánchez](/es/author/oscar-r.-sanchez/).
+**Supervisor:** [Juan David Leongómez](/en/#about) and [Oscar R. Sánchez](/en/author/oscar-r.-sanchez/).
 
 ## **Research Project (RA)**
 
@@ -64,7 +64,7 @@ Universidad El Bosque, 2024-2025
 
 Universidad El Bosque, since 2025.
 
-**Supervisores:** [Juan David Leongómez](/es/#about) and [Oscar R. Sánchez](/es/author/oscar-r.-sanchez/).
+**Supervisores:** [Juan David Leongómez](/en/#about) and [Oscar R. Sánchez](/en/author/oscar-r.-sanchez/).
 
 ## **Research Project (RA)**
 
@@ -72,4 +72,4 @@ Universidad El Bosque, since 2025.
 
 Universidad El Bosque, since 2025.
 
-**Supervisores:** [Juan David Leongómez](/es/#about).
+**Supervisores:** [Juan David Leongómez](/en/#about).

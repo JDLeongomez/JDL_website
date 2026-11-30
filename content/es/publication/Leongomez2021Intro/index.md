@@ -3,7 +3,7 @@ title = "Voice modulation: From origin and mechanism to social impact"
 date = 2021-11-01T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["admin", "kasia", "David Reby", "Disa Sauter", "Nadine Lavan", "Marcus Perlman", "Jaroslava Varella Valentova"]
+authors = ["admin", "kasia", "David Reby", "Disa Sauter", "Nadine Lavan", "Marcus Perlman", "Jaroslava V. Valentova"]
 author_notes = ["Contribución igual", "Contribución igual"]
 
 # Publication type.

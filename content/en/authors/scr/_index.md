@@ -15,10 +15,10 @@ role: Professor of Human Ethology
 # Organizations/Affiliations
 organizations:
 - name: University of Stirling
-  url: "http://www.stir.ac.uk/"
+  url: "https://www.stir.ac.uk/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Professor of Human Ethology (Division of Psychology, University of Stirling, Stirling, UK), and former president of the [International Society for Human Ethology (ISHE)](http://www.ishe.org/).
+bio: Professor of Human Ethology (Division of Psychology, University of Stirling, Stirling, UK), and former president of the [International Society for Human Ethology (ISHE)](https://www.ishe.org/).
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -51,4 +51,4 @@ user_groups:
 
 ---
 
-I met Craig back in 2008, when I started the MSc in Evolutionary Psychology, which he directed, at the [University of Liverpool](https://www.liverpool.ac.uk/). Craig supervised my MSc research project during 2008 and 2009, and from 2010 to 2014 he was my doctoral supervisor at the [University of Stirling](http://www.stir.ac.uk/). Since the beginning, we have worked together in a variety of projects, and have published several articles. For more information and to see his work and publications, visit his [website](https://www.scraigroberts.com/) or his [Stirling University page](https://www.stir.ac.uk/people/255834).
+I met Craig back in 2008, when I started the MSc in Evolutionary Psychology, which he directed, at the [University of Liverpool](https://www.liverpool.ac.uk/). Craig supervised my MSc research project during 2008 and 2009, and from 2010 to 2014 he was my doctoral supervisor at the [University of Stirling](https://www.stir.ac.uk/). Since the beginning, we have worked together in a variety of projects, and have published several articles. For more information and to see his work and publications, visit his [website](https://www.scraigroberts.com/) or his [Stirling University page](https://www.stir.ac.uk/people/255834).

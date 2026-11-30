@@ -3,7 +3,7 @@ title = "Distinctiveness and femininity, rather than symmetry and masculinity, a
 date = 2024-01-31T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["karel", "Petr Tureček", "S. Adil Saribay", "Ondřej Pavlovič", "admin", "scr", "jh", "Jaroslava Varella Valentova", "Silviu Apostol", "Robert Mbe Akoko", "Marco A. C. Varella"]
+authors = ["karel", "Petr Tureček", "S. Adil Saribay", "Ondřej Pavlovič", "admin", "scr", "jh", "Jaroslava V. Valentova", "Silviu Apostol", "Robert Mbe Akoko", "Marco Antônio Corrêa Varella"]
 
 # Publication type.
 # Legend:

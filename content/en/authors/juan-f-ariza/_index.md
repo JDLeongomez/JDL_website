@@ -76,7 +76,7 @@ He holds a degree in music education from [Universidad Pedagógica Nacional](htt
 
 *Musicalidad y cohesion social: Una aproximación experimental y bibliográfica desde el trabajo en equipo* [Musicality and social cohesion: An experimental and bibliographic approach from teamwork]
 
-<a href="http://hdl.handle.net/20.500.12209/10443" target="_blank">http://hdl.handle.net/20.500.12209/10443</a>
+<a href="https://hdl.handle.net/20.500.12209/10443" target="_blank">https://hdl.handle.net/20.500.12209/10443</a>
 
 Universidad Pedagógica Nacional, 2018-2019
 

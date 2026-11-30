@@ -18,7 +18,7 @@ role: BA Music Education | Research supervision 2018-2019 (Distinction)
 # Organizations/Affiliations
 organizations:
 - name: Universidad Pedagógica Nacional
-  url: "http://www.pedagogica.edu.co/"
+  url: "https://www.upn.edu.co/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: BA research project student between 2018 and 2019 (Distinction).
@@ -56,7 +56,7 @@ Natalia holds a degree in music education from [Universidad Pedagógica Nacional
 
 *Musicalidad y cohesion social: Una aproximación experimental y bibliográfica desde el trabajo en equipo* [Musicality and social cohesion: An experimental and bibliographic approach from teamwork]
 
-<a href="http://hdl.handle.net/20.500.12209/10443" target="_blank">http://hdl.handle.net/20.500.12209/10443</a>
+<a href="https://hdl.handle.net/20.500.12209/10443" target="_blank">https://hdl.handle.net/20.500.12209/10443</a>
 
 Universidad Pedagógica Nacional, 2018-2019
 

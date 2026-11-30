@@ -3,7 +3,7 @@ title = "Evidence of systematic differences between the faces of social media cr
 date = 2026-01-05T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Vojtěch Fiala", "Sławomir Wacewicz", "Anna Szala", "S. Adil Sarıbay", "admin", "Mahzad Berenji", "Fatih Aydık", "Pavlína Hillerová", "Karel"]
+authors = ["Vojtěch Fiala", "Sławomir Wacewicz", "Anna Szala", "S. Adil Saribay", "admin", "Mahzad Berenji", "Fatih Aydık", "Pavlína Hillerová", "karel"]
 
 # Publication type.
 # Legend:

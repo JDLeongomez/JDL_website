@@ -3,10 +3,10 @@ title = "A global platform for human behavioral evolutionary science: Introducin
 date = 2026-09-25T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Ulysses Albuquerque", "Ricardo Correia", "Ana Maria Fernandez",
+authors = ["Ulysses Albuquerque", "Ricardo Correia", "Ana M. Fernández",
 "Washington Soares Ferreira Júnior", "Maryanne Fisher", "Wallisen Hattori",
 "admin", "Fívia Lopes", "Alvaro Mailhos", "Walter Silva", "Mauro Silva Júnior",
-"Jaroslava Valentova", "Marco Varella"]
+"Jaroslava V. Valentova", "Marco Antônio Corrêa Varella"]
 
 # Publication type.
 # Legend:

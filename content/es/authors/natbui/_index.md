@@ -18,7 +18,7 @@ role: Educación Musical | Supervisión de investigación 2018-2019 (Trabajo de 
 # Organizations/Affiliations
 organizations:
 - name: Universidad Pedagógica Nacional
-  url: "http://www.pedagogica.edu.co/"
+  url: "https://www.upn.edu.co/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Estudiante de investigación de Pregrado entre 2018 y 2019 (Trabajo de grado meritorio).
@@ -56,7 +56,7 @@ Natalia es licenciada en educación musical por la [Universidad Pedagógica Naci
 
 *Musicalidad y cohesion social: Una aproximación experimental y bibliográfica desde el trabajo en equipo*
 
-<a href="http://hdl.handle.net/20.500.12209/10443" target="_blank">http://hdl.handle.net/20.500.12209/10443</a>
+<a href="https://hdl.handle.net/20.500.12209/10443" target="_blank">https://hdl.handle.net/20.500.12209/10443</a>
 
 Universidad Pedagógica Nacional, 2018-2019
 

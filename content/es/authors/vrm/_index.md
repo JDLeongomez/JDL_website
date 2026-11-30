@@ -15,7 +15,7 @@ role: Lecturer in Psychology
 # Organizations/Affiliations
 organizations:
 - name: University of Stirling
-  url: "http://www.stir.ac.uk/"
+  url: "https://www.stir.ac.uk/"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Lecturer (Division of Psychology, University of Stirling, Stirling, Reino Unido).
@@ -51,6 +51,6 @@ user_groups:
 
 ---
 
-Conocí a Vicky en 2010, cuando inicié mis estudios doctorales en la [Universidad de Stirling](http://www.stir.ac.uk/). Desde el incio hemos mantenido una gran amistad y hemos colaborado y publicado varios artículos. En 2015, estuvo de visita en Bogotá junto con su familia, paseando e incluso dando una tremenda conferencia. Para más información y conocer su trabajo y publicaciones, visita su [página de la Universidad de Stirling](https://www.stir.ac.uk/people/256768).
+Conocí a Vicky en 2010, cuando inicié mis estudios doctorales en la [Universidad de Stirling](https://www.stir.ac.uk/). Desde el incio hemos mantenido una gran amistad y hemos colaborado y publicado varios artículos. En 2015, estuvo de visita en Bogotá junto con su familia, paseando e incluso dando una tremenda conferencia. Para más información y conocer su trabajo y publicaciones, visita su [página de la Universidad de Stirling](https://www.stir.ac.uk/people/256768).
 
 {{< figure src="mirador.jpg" title="Vicky, su hijo Toren y yo disfrutando la vista de Bogotá durante su visita en 2015" width=80% >}}

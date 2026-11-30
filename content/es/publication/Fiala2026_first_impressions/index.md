@@ -3,7 +3,7 @@ title = "Self‐reported social media use does not affect cross‐cultural conse
 date = 2026-03-04T00:00:00
 
 # Authors. Comma separated list, e.g. `["Bob Smith", "David Jones"]`.
-authors = ["Vojtěch Fiala", "Sławomir Wacewicz", "Zuzana Štěrbová", "Ondřej Pavlovič", "admin", "ancc", "S. Adil Sarıbay", "Karel", "Petr Tureček"]
+authors = ["Vojtěch Fiala", "Sławomir Wacewicz", "Zuzana Štěrbová", "Ondřej Pavlovič", "admin", "ancc", "S. Adil Saribay", "karel", "Petr Tureček"]
 
 # Publication type.
 # Legend:

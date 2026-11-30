@@ -80,7 +80,7 @@ Lina primero hizo su proyecto de investigación de pregrado entre 2016 y 2017, y
 
 Universidad El Bosque, 2016-2017.
 
-**Supervisores:** [Juan David Leongómez](/en/#about), [Oscar R. Sánchez](/en/author/oscar-r.-sanchez/), y [Eugenio Valderrama](/en/author/eugenio-valderrama/).
+**Supervisores:** [Juan David Leongómez](/es/#about), [Oscar R. Sánchez](/es/author/oscar-r.-sanchez/), y [Eugenio Valderrama](/es/author/eugenio-valderrama/).
 
 ## **Asistente Proyecto de Investigación**  
 
@@ -88,4 +88,4 @@ Universidad El Bosque, 2016-2017.
 
 Universidad El Bosque, 2018
 
-**Supervisores:** [Juan David Leongómez](/en/#about), [Oscar R. Sánchez](/en/author/oscar-r.-sanchez/), [Eugenio Valderrama](/en/author/eugenio-valderrama/), y [Milena Vásquez-Amézquita](/en/author/milena-vasquez-amezquita/)
+**Supervisores:** [Juan David Leongómez](/es/#about), [Oscar R. Sánchez](/es/author/oscar-r.-sanchez/), [Eugenio Valderrama](/es/author/eugenio-valderrama/), y [Milena Vásquez-Amézquita](/es/author/milena-vasquez-amezquita/)

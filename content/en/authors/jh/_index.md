@@ -18,7 +18,7 @@ organizations:
   url: "https://cuni.cz/uken-1.html"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Professor and principal investigator of the [Human Ethology](https://etologiecloveka.cz/index.php/en/) research group (Faculty of Science, Charles University in Prague, Prague, Czech Republic), and Vice President of the [International Society for Human Ethology (ISHE)](http://www.ishe.org/)
+bio: Professor and principal investigator of the [Human Ethology](https://etologiecloveka.cz/index.php/en/) research group (Faculty of Science, Charles University in Prague, Prague, Czech Republic), and Vice President of the [International Society for Human Ethology (ISHE)](https://www.ishe.org/)
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -51,4 +51,4 @@ user_groups:
 
 ---
 
-Jan is an important collaborator to my doctoral supervisor [S. Craig Roberts](/es/author/s.-craig-roberts/), who became an important contributor to my doctoral research. We have worked on several projects and publications, mainly related to vocal and facial signals and their effects on the choice of a mate in humans. For more information and to see his work and publications, visit [his profile](https://etologiecloveka.cz/index.php/en/people/jan-havlicek/), and the page of the [Human Ethology](https://etologiecloveka.cz/index.php/en/) research group (Faculty of Science, Charles University in Prague, Prague, Czech Republic).
+Jan is an important collaborator to my doctoral supervisor [S. Craig Roberts](/en/author/s.-craig-roberts/), who became an important contributor to my doctoral research. We have worked on several projects and publications, mainly related to vocal and facial signals and their effects on the choice of a mate in humans. For more information and to see his work and publications, visit [his profile](https://etologiecloveka.cz/index.php/en/people/jan-havlicek/), and the page of the [Human Ethology](https://etologiecloveka.cz/index.php/en/) research group (Faculty of Science, Charles University in Prague, Prague, Czech Republic).

@@ -73,4 +73,4 @@ Mateo has been working on his own research ideas, and we have often dicussed stu
 
 Universidad El Bosque, 2018 - 2021
 
-**Supervisor:** [Juan David Leongómez](/es/#about)
+**Supervisor:** [Juan David Leongómez](/en/#about)
